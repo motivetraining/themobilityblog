@@ -271,6 +271,13 @@ actual queries after 6 to 8 weeks and revise the headings and intro to match.
 | 08 | [Hip flexor mobility](08-hip-flexor-mobility.md) | hip flexor mobility exercises | 550 | 26 |
 | 09 | [Strength training for mobility](09-strength-training-for-mobility.md) | mobility strength training | 360 | 26 |
 | 10 | [Wrist mobility exercises](10-wrist-mobility-exercises.md) | wrist mobility exercises | 810 | 44 |
+| 14 | [The Cossack squat](14-cossack-squat.md) | cossack squat | 36,300 | 35 |
+| 15 | [The world's greatest stretch](15-worlds-greatest-stretch.md) | world's greatest stretch | 18,200 | 35 |
+| 16 | [Adductor stretches](16-adductor-stretch.md) | adductor stretch | 9,600 | 25 |
+| 17 | [Overcoming isometrics](17-overcoming-isometrics.md) | overcoming isometrics | 1,300 | 17 |
+
+Briefs 14 to 17 come from the December 2026 topic plan (Mangools, US,
+pulled 2026-12-02).
 
 Do 00 first. It already ranks (position 81), and every later post links back
 to it.
