@@ -15,6 +15,9 @@ export const BRIAN_PATH = "/author/brian-murray";
 export const BRIAN_URL = `${SITE}${BRIAN_PATH}`;
 export const BRIAN_ID = `${BRIAN_URL}#person`;
 export const BRIAN_MOTIVE_PROFILE = "https://www.movewithpurpose.com/trainer/brian-murray";
+/** Headshot (Brian, 2026-12-10), the same photo as his Motive profile. */
+export const BRIAN_PHOTO = "/images/authors/brian-murray.webp";
+export const BRIAN_THUMB = "/images/authors/brian-murray-thumb.webp";
 
 const FAS = { "@type": "Organization", name: "Functional Anatomy Seminars", url: "https://functionalanatomyseminars.com/" } as const;
 
@@ -89,6 +92,7 @@ export function brianPerson() {
     url: BRIAN_URL,
     jobTitle: JOB_TITLE,
     description: SHORT_BIO,
+    image: `${SITE}${BRIAN_PHOTO}`,
     worksFor: { "@type": "Organization", name: "Motive Training", url: "https://www.movewithpurpose.com/" },
     knowsAbout: KNOWS_ABOUT,
     hasCredential: CREDENTIALS.map((c) => ({
