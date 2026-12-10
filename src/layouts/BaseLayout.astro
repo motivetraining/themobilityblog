@@ -7,6 +7,7 @@ import soraLatin from "@fontsource-variable/sora/files/sora-latin-wght-normal.wo
 import Analytics from "@/components/Analytics.astro";
 import { withUtm } from "@/lib/utm.mjs";
 import { TOPICS } from "@/lib/topics";
+import { brianRef } from "@/lib/author";
 
 interface Props {
   title: string;
@@ -95,16 +96,19 @@ const footerTopics = (["fundamentals", "stretching", "isometrics", "hips", "prog
       set:html={JSON.stringify({
         "@context": "https://schema.org",
         "@type": "WebSite",
+        "@id": "https://www.themobilityblog.com#website",
         name: "The Mobility Blog",
         url: "https://www.themobilityblog.com",
         inLanguage: "en-US",
         publisher: {
           "@type": "Organization",
+          "@id": "https://www.themobilityblog.com#organization",
           name: "The Mobility Blog",
           url: "https://www.themobilityblog.com",
-          logo: "https://www.themobilityblog.com/apple-touch-icon.png",
+          logo: { "@type": "ImageObject", url: "https://www.themobilityblog.com/apple-touch-icon.png" },
           sameAs: ["https://www.instagram.com/themobilityblog/"],
         },
+        author: brianRef(),
       })}
     />
     <Analytics />

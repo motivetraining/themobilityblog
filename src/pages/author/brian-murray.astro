@@ -1,0 +1,119 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Breadcrumbs from "@/components/Breadcrumbs.astro";
+import PostCard from "@/components/PostCard.astro";
+import { withUtm } from "@/lib/utm.mjs";
+import {
+  BRIAN_URL,
+  BRIAN_PATH,
+  BRIAN_MOTIVE_PROFILE,
+  COACHING_SINCE,
+  MOTIVE_FOUNDED,
+  YEARS_COACHING,
+  CREDENTIAL_LIST,
+  BRIAN_PHOTO,
+  brianPerson,
+} from "@/lib/author";
+
+// Brian's author page. Every post he wrote links its byline and author box
+// here, and its BlogPosting author points at the same Person @id, so search
+// engines and AI tools can tie the articles to one person with stated
+// credentials.
+const posts = (await getCollection("post", ({ data }) => data.published && data.author === "Brian Murray")).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
+);
+
+const motive = withUtm("https://www.movewithpurpose.com/", { medium: "page", content: "author-brian-murray" });
+const profile = withUtm(BRIAN_MOTIVE_PROFILE, { medium: "page", content: "author-brian-murray" });
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": `${BRIAN_URL}#profile`,
+  url: BRIAN_URL,
+  name: "Brian Murray, Author at The Mobility Blog",
+  inLanguage: "en-US",
+  isPartOf: { "@id": "https://www.themobilityblog.com#website" },
+  mainEntity: brianPerson(),
+};
+
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "About", href: "/about" },
+  { name: "Brian Murray", href: BRIAN_PATH },
+];
+---
+
+<BaseLayout
+  title="Brian Murray, Mobility Coach and Author | The Mobility Blog"
+  description={`Brian Murray has coached since ${COACHING_SINCE}, founded Motive Training in South Austin in ${MOTIVE_FOUNDED}, and holds FRCms, FRA, FRSC, and KINSTRETCH certifications.`}
+  canonical={BRIAN_URL}
+>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <article>
+    <header class="hero-band border-b border-slate-200/70">
+      <div class="max-w-wide mx-auto px-4 sm:px-6 py-10 sm:py-14">
+        <Breadcrumbs crumbs={crumbs} hideCurrent />
+        <div class="flex flex-col-reverse sm:flex-row sm:items-center gap-6 sm:gap-10">
+          <div>
+            <h1 class="text-4xl sm:text-5xl font-bold tracking-tight">Brian Murray</h1>
+            <p class="mt-4 text-lg text-slate-600">Mobility coach, founder of Motive Training, and editor of The Mobility Blog</p>
+          </div>
+          <img
+            src={BRIAN_PHOTO}
+            alt="Brian Murray"
+            width="640"
+            height="800"
+            class="w-40 sm:w-48 aspect-[4/5] object-cover rounded-2xl ring-1 ring-slate-200 shrink-0"
+            loading="eager"
+          />
+        </div>
+      </div>
+    </header>
+    <div class="max-w-wide mx-auto px-4 sm:px-6 py-10 sm:py-14">
+      <div class="prose prose-slate sm:prose-lg max-w-prose prose-headings:scroll-mt-24 prose-p:leading-[1.8]">
+        <p>
+          Brian Murray has coached since {COACHING_SINCE}, {YEARS_COACHING} years of helping people move better, get
+          stronger, and train without pain. In {MOTIVE_FOUNDED} he founded <a href={motive}>Motive Training</a>, a
+          personal training studio in South Austin, TX, where every program starts with a joint-by-joint assessment.
+        </p>
+        <p>
+          He started The Mobility Blog as a home for useful, honest writing on mobility and joint health. He writes most
+          of the posts here and edits the rest. His work also appears on
+          <a href="https://www.elitefts.com/">EliteFTS</a>.
+        </p>
+        <p>
+          His coaching is built on Functional Range Conditioning (FRC) and KINSTRETCH, with WeckMethod for rotational
+          work and years of hands-on time with clients. The goal on this site is the same as in the studio: make the
+          ideas simple enough to use, and say plainly where the evidence is thin.
+        </p>
+
+        <h2>Credentials</h2>
+        <ul>
+          {CREDENTIAL_LIST.map((c) => <li>{c}</li>)}
+        </ul>
+
+        <h2>Elsewhere</h2>
+        <ul>
+          <li><a href={profile}>Brian's coach profile at Motive Training</a></li>
+          <li><a href={motive}>Motive Training</a>, South Austin, TX</li>
+          <li><a href="https://www.elitefts.com/">EliteFTS</a>, where he contributes articles</li>
+        </ul>
+      </div>
+
+      {
+        posts.length > 0 && (
+          <section aria-labelledby="posts-by-brian" class="mt-16">
+            <h2 id="posts-by-brian" class="text-2xl font-bold tracking-tight border-t border-slate-200 pt-12 mb-8">
+              Posts by Brian
+            </h2>
+            <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+              {posts.map((p) => <PostCard post={p} heading="h3" />)}
+            </ul>
+          </section>
+        )
+      }
+    </div>
+  </article>
+</BaseLayout>

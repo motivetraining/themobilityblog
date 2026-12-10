@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 
+# LLM-readable site index: https://www.themobilityblog.com/llms.txt
+
 Sitemap: https://www.themobilityblog.com/sitemap-index.xml

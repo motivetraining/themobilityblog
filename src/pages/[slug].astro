@@ -9,6 +9,7 @@ import PostCard from "@/components/PostCard.astro";
 import TableOfContents from "@/components/TableOfContents.astro";
 import { TOPICS } from "@/lib/topics";
 import { readingMinutes, wordCount, formatDate } from "@/lib/reading-time";
+import { BRIAN_PATH, brianPerson } from "@/lib/author";
 
 export async function getStaticPaths() {
   const posts = await getCollection("post", ({ data }) => data.published);
@@ -28,7 +29,10 @@ const modified = post.data.dateModified ?? post.data.date;
 // Brian's byline links to the on-site author page, which carries his Person
 // schema; guest authors link wherever their frontmatter says.
 const isBrian = post.data.author === "Brian Murray";
-const authorUrl = post.data.authorUrl ?? (isBrian ? "/about" : undefined);
+const authorUrl = post.data.authorUrl ?? (isBrian ? BRIAN_PATH : undefined);
+// A guest byline can carry credentials after a comma ("Name, LMT"); in the
+// schema the name and the credentials go in separate fields.
+const [guestName, ...guestSuffix] = post.data.author.split(",").map((s) => s.trim());
 
 // Show the updated date only when the revision is a real one, not the same-day
 // save WordPress stamped on most imports.
@@ -58,30 +62,35 @@ const crumbs = [
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
+  "@id": `${canonical}#article`,
+  url: canonical,
   headline: post.data.title,
   description: post.data.description,
   datePublished: post.data.date.toISOString(),
   dateModified: modified.toISOString(),
-  ...(imageUrl && { image: imageUrl }),
+  image: imageUrl ?? `${site}/og-default.jpg`,
   inLanguage: "en-US",
   wordCount: wordCount(post.body),
   timeRequired: `PT${minutes}M`,
   ...(post.data.categories.length > 0 && { articleSection: post.data.categories[0] }),
   ...(post.data.tags.length > 0 && { keywords: post.data.tags.map((t) => TOPICS[t].label) }),
   author: isBrian
-    ? { "@type": "Person", "@id": `${site}/about#brian-murray`, name: "Brian Murray", url: `${site}/about` }
+    ? brianPerson()
     : {
         "@type": "Person",
-        name: post.data.author,
+        name: guestName,
+        ...(guestSuffix.length > 0 && { honorificSuffix: guestSuffix.join(", ") }),
         ...(post.data.authorUrl && { url: post.data.authorUrl }),
       },
   publisher: {
     "@type": "Organization",
+    "@id": `${site}#organization`,
     name: "The Mobility Blog",
     url: site,
     logo: { "@type": "ImageObject", url: `${site}/apple-touch-icon.png` },
   },
-  mainEntityOfPage: canonical,
+  mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
+  isPartOf: { "@id": `${site}#website` },
 };
 ---
 
