@@ -53,7 +53,7 @@ Google until they get a second, so leave them for last or skip them for now.
 
 These match `briefs/README.md`, which governs every post on the site:
 
-- First person as Brian, a mobility coach with sixteen years of experience,
+- First person as Brian, a mobility coach since 2009 (17 years in 2026),
   founder of Motive Training in Austin, TX, trained in FRC. "I" for his view,
   "we" for what Motive does with clients. No invented client stories or
   numbers.

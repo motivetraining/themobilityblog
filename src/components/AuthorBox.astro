@@ -1,5 +1,6 @@
 ---
 import { withUtm } from "@/lib/utm.mjs";
+import { BRIAN_PATH, COACHING_SINCE, MOTIVE_FOUNDED } from "@/lib/author";
 
 // End-of-post author section for Brian's posts. One component instead of a
 // bio pasted into every Markdown file, so it stays consistent and editable in
@@ -18,13 +19,14 @@ const online = withUtm("https://www.movewithpurpose.com/kinstretch-online", {
 >
   <h2 id="about-the-author" class="text-xs font-semibold uppercase tracking-[0.14em] text-teal-700 mb-3">About the Author</h2>
   <p class="text-slate-700 leading-relaxed">
-    <a href="/about" class="font-semibold text-teal-700 underline decoration-1 underline-offset-2 hover:text-teal-800">Brian Murray</a>
-    is a mobility coach with sixteen years of experience helping people move better, feel stronger, and train
-    without pain. He founded <a href={motive} class="text-teal-700 underline decoration-1 underline-offset-2 hover:text-teal-800">Motive Training</a>,
-    a personal training studio in Austin, TX, and created
+    <a href={BRIAN_PATH} class="font-semibold text-teal-700 underline decoration-1 underline-offset-2 hover:text-teal-800">Brian Murray</a>
+    has coached since {COACHING_SINCE}, helping people move better, feel stronger, and train without pain. In {MOTIVE_FOUNDED} he
+    founded <a href={motive} class="text-teal-700 underline decoration-1 underline-offset-2 hover:text-teal-800">Motive Training</a>,
+    a personal training studio in South Austin, TX, and he created
     <a href={online} class="text-teal-700 underline decoration-1 underline-offset-2 hover:text-teal-800">Motive Mobility</a>,
-    an online platform for joint health and movement longevity that includes KINSTRETCH Online. His coaching draws on
-    Functional Range Conditioning (FRC), WeckMethod, and years of hands-on work, with the goal of making complex ideas
-    simple enough to use.
+    an online platform for joint health and movement longevity that includes KINSTRETCH Online. He is a Functional Range
+    Conditioning Mobility Specialist (FRCms) and holds Functional Range Assessment (FRA), Functional Range Strength Coach
+    (FRSC), KINSTRETCH Level I and II, FR Lower-Limb, and FR Spine certifications.
+    <a href={BRIAN_PATH} class="text-teal-700 underline decoration-1 underline-offset-2 hover:text-teal-800">Full bio and credentials</a>
   </p>
 </aside>

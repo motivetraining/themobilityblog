@@ -127,8 +127,8 @@ are held to the same standard:
 
 ## Voice (How the Site Sounds)
 
-- First person, from Brian: a mobility coach with sixteen years of hands-on
-  experience, running Motive Training in Austin, TX, trained in Functional
+- First person, from Brian: a mobility coach who has coached since 2009 (17
+  years as of 2026), running Motive Training in Austin, TX, trained in Functional
   Range Conditioning (FRC) and WeckMethod. Use "I" for his view and "we" for
   what Motive does with clients. Don't invent client stories, names, or
   numbers. Describe patterns ("people who come in with...") rather than

@@ -6,6 +6,7 @@ import PostCard from "@/components/PostCard.astro";
 import TopicLinks from "@/components/TopicLinks.astro";
 import { TOPICS, TOPIC_SLUGS } from "@/lib/topics";
 import { readingMinutes, formatShortDate } from "@/lib/reading-time";
+import { brianRef } from "@/lib/author";
 
 const site = "https://www.themobilityblog.com";
 const posts = (await getCollection("post", ({ data }) => data.published)).sort(
@@ -18,8 +19,13 @@ const topics = TOPIC_SLUGS.filter((slug) => posts.some((p) => p.data.tags.includ
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Blog",
+  "@id": `${site}#blog`,
   name: "The Mobility Blog",
   url: site,
+  inLanguage: "en-US",
+  isPartOf: { "@id": `${site}#website` },
+  publisher: { "@id": `${site}#organization` },
+  author: brianRef(),
   description:
     "Practical, evidence-informed writing on mobility, stretching, and joint health from coaches who teach it.",
   blogPost: posts.map((p) => ({

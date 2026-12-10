@@ -9,11 +9,13 @@ Some posts are technical, some are philosophical, but the goal stays the same: h
 
 ## About Brian Murray
 
-[Brian Murray](https://www.movewithpurpose.com/meet-the-founder) started The Mobility Blog to create a home for writing, editing, and collaborating on useful, honest work in the fitness and mobility space. He writes most of the posts here and edits the rest.
+[Brian Murray](/author/brian-murray) started The Mobility Blog to create a home for writing, editing, and collaborating on useful, honest work in the fitness and mobility space. He writes most of the posts here and edits the rest.
 
-Brian is a mobility coach with sixteen years of experience helping people move better, get stronger, and train without pain. He founded [Motive Training](https://www.movewithpurpose.com/), a personal training facility in Austin, TX, and created [Motive Mobility](https://www.movewithpurpose.com/kinstretch-online), an online platform for joint health and movement longevity that includes KINSTRETCH Online classes.
+Brian has coached since 2009, helping people move better, get stronger, and train without pain. In 2018 he founded [Motive Training](https://www.movewithpurpose.com/), a personal training studio in South Austin, TX, and he created [Motive Mobility](https://www.movewithpurpose.com/kinstretch-online), an online platform for joint health and movement longevity that includes KINSTRETCH Online classes.
 
-His coaching draws on Functional Range Conditioning (FRC) and WeckMethod, alongside years of hands-on work with clients. The aim is to bridge mobility and performance: make the concepts simple enough to act on, and honest about what the evidence does and doesn't support.
+His coaching draws on Functional Range Conditioning (FRC), KINSTRETCH, and WeckMethod, alongside years of hands-on work with clients. He is a Functional Range Conditioning Mobility Specialist (FRCms), holds Functional Range Assessment (FRA) and KINSTRETCH Level II certifications, and also writes for EliteFTS. The aim is to bridge mobility and performance: make the concepts simple enough to act on, and honest about what the evidence does and doesn't support.
+
+His full credentials and every post he has written are on [his author page](/author/brian-murray).
 
 ## How We Write
 
