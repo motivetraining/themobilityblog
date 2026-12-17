@@ -1,8 +1,9 @@
 ---
 title: "The 90/90 Hip Stretch: How to Do It Right, and What It's Actually Training"
 metaTitle: "The 90/90 Hip Stretch, Done Right"
-description: "How to do the 90/90 hip stretch: setup, what you should feel, how to adjust it to your own hips, and how to load it so the range becomes usable."
+description: "How to do the 90/90 hip stretch: setup, what to feel, how to adjust it to your hips, how to load it, and how to do 90/90 switches."
 date: "2026-10-02T12:00:00Z"
+dateModified: "2026-12-04T12:00:00Z"
 featuredImage: "/images/posts/90-90-hip-stretch.jpg"
 imageAlt: "Illustration of a translucent pelvis and hip joint, with the head of the femur glowing inside the socket and ribbons of color circling the joint"
 categories:
@@ -94,13 +95,34 @@ Once you can create tension in the position, lift-offs ask you to actively move 
 
 Short holds of a few seconds and a handful of reps per side are a reasonable place to start. Some people cramp at first, which usually settles with practice.
 
-### Transitions
-
-Switching from one 90/90 to the other is where the position starts to look like movement. There's no single right way to do it. You can transition with the feet planted, with more or less help from your hands, slower or faster, depending on what you can do and control without pain. What matters is the focus: you're training the rotational capacity of the hips through the transition, so think about pulling or pushing yourself into each position rather than throwing the legs around and landing wherever they end up.
-
 ### Where It Goes From Here
 
-There's a lot you can build from the 90/90: adding load, moving into lunges or standing from the position, or using it as a base for other end-range work. Which of those makes sense depends on the person, which is the real answer to most questions about this position.
+There's a lot you can build from the 90/90: switching sides (next section), adding load, moving into lunges or standing from the position, or using it as a base for other end-range work. Which of those makes sense depends on the person, which is the real answer to most questions about this position.
+
+## 90/90 Hip Rotation: Switching Sides
+
+90/90 hip rotation, often called 90/90 switches, means moving from a 90/90 on one side to a 90/90 on the other by turning both hips at once. The front hip rotates from external into internal rotation while the back hip rotates from internal into external. It's where the position becomes movement, and where you find out whether you can control the rotation you have or only sit in it.
+
+### How to Do 90/90 Switches
+
+1. Start in a 90/90, sitting tall, with your hands on the floor beside or slightly behind your hips.
+2. Lift both knees so they point toward the ceiling, keeping your feet planted a little wider than your hips.
+3. Let both knees turn to the other side together, rotating from the hips, until you land in a 90/90 facing the other way.
+4. Settle in, sit tall, then rotate back.
+
+There's no single right way to do this. You can switch with more or less help from your hands, slower or faster, depending on what you can do and control without pain. What matters is the focus: you're training the rotational capacity of the hips through the whole arc, so think about pulling or pushing yourself into each position rather than throwing the legs around and landing wherever they end up.
+
+You should feel the hips doing the turning, with the most effort near the end of the arc on the side rotating inward. If the knees are doing the work instead, or one side drops to the floor before you've finished rotating, the range on that side is ahead of your control of it.
+
+The most common fault is leaning back onto the hands and letting the legs fall from side to side. It looks smooth, but momentum is doing the rotating. Slow down until you can stop at any point in the switch.
+
+As a starting point, five to ten slow switches each way is plenty. Treat that as a dose to adjust, not a target.
+
+### If Switches Are Too Hard, or Too Easy
+
+To make them easier, widen your feet, keep more weight in your hands, sit on a block, or only rotate partway and come back. A smaller arc you control does more than a full one you collapse through.
+
+To make them harder, take your hands off the floor and reach them forward, pause at each end and add a lift-off on the back hip before you switch, or slow the whole arc down. Coming all the way up onto your knees between sides, without using your hands, is a further step once the floor version feels easy.
 
 ## How Often, and Where It Fits
 
