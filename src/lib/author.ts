@@ -7,6 +7,11 @@
 const SITE = "https://www.themobilityblog.com";
 
 export const COACHING_SINCE = 2009;
+/**
+ * The year Brian started Motive Training. The first Motive gym opened in Grand Rapids in 2019 and the South Austin
+ * gym in January 2024, so never write that Motive opened, or was founded, in South Austin in this year. In text
+ * search engines read, Motive is a "personal training gym", matching movewithpurpose.com.
+ */
 export const MOTIVE_FOUNDED = 2018;
 /** Years coaching, counted at build time (17 in 2026). */
 export const YEARS_COACHING = new Date().getFullYear() - COACHING_SINCE;
@@ -80,8 +85,8 @@ export const KNOWS_ABOUT = [
 
 export const SAME_AS = [BRIAN_MOTIVE_PROFILE, "https://www.movewithpurpose.com/meet-the-founder"];
 
-/** Short bio, used in schema descriptions and llms.txt. */
-export const SHORT_BIO = `Mobility coach since ${COACHING_SINCE}, founder of Motive Training in South Austin, TX (${MOTIVE_FOUNDED}), FRCms, FRA, and KINSTRETCH Level II, and a contributor to EliteFTS.`;
+/** Short bio, used in schema descriptions. */
+export const SHORT_BIO = `Mobility coach since ${COACHING_SINCE}. Started Motive Training in ${MOTIVE_FOUNDED} and runs its personal training gym in South Austin, TX. FRCms, FRA, and KINSTRETCH Level II, and a contributor to EliteFTS.`;
 
 /** The full Person node: the author page's main entity, and every Brian post's author. */
 export function brianPerson() {

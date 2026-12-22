@@ -11,7 +11,7 @@ Some posts are technical, some are philosophical, but the goal stays the same: h
 
 [Brian Murray](/author/brian-murray) started The Mobility Blog to create a home for writing, editing, and collaborating on useful, honest work in the fitness and mobility space. He writes most of the posts here and edits the rest.
 
-Brian has coached since 2009, helping people move better, get stronger, and train without pain. In 2018 he founded [Motive Training](https://www.movewithpurpose.com/), a personal training studio in South Austin, TX, and he created [Motive Mobility](https://www.movewithpurpose.com/kinstretch-online), an online platform for joint health and movement longevity that includes KINSTRETCH Online classes.
+Brian has coached since 2009, helping people move better, get stronger, and train without pain. He started [Motive Training](https://www.movewithpurpose.com/) in 2018 and runs its personal training gym in South Austin, TX. He also created [Motive Mobility](https://www.movewithpurpose.com/kinstretch-online), an online platform for joint health and movement longevity that includes KINSTRETCH Online classes.
 
 His coaching draws on Functional Range Conditioning (FRC), KINSTRETCH, and WeckMethod, alongside years of hands-on work with clients. He is a Functional Range Conditioning Mobility Specialist (FRCms), holds Functional Range Assessment (FRA) and KINSTRETCH Level II certifications, and also writes for EliteFTS. The aim is to bridge mobility and performance: make the concepts simple enough to act on, and honest about what the evidence does and doesn't support.
 
