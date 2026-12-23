@@ -5,3 +5,7 @@ dist/
 .env
 .DS_Store
 __pycache__/
+# Versions are pinned in package-lock.json. A Bun lockfile beside it would be a
+# second, competing pin, so one made by a stray `bun install` stays out of git.
+bun.lock
+bun.lockb

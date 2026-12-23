@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm ci",
   "redirects": [
     { "source": "/feed", "destination": "/rss.xml", "permanent": true },
     { "source": "/feed/:path*", "destination": "/rss.xml", "permanent": true },

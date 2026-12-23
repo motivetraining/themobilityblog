@@ -108,7 +108,7 @@ Where traditional fitness teaches you to hold posture, and FP teaches you to int
 
 ---
 
-**Editor's Note:** I have the least experience with DNS and PRI, but I’ve been around enough practitioners to* somewhat *understand their core philosophies. That being said, do your own research, always.
+**Editor's Note:** I have the least experience with DNS and PRI, but I’ve been around enough practitioners to *somewhat* understand their core philosophies. That being said, do your own research, always.
 
 ---
 

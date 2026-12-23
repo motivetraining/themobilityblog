@@ -25,7 +25,7 @@ Start the file with this block, exactly this shape:
 ```yaml
 ---
 title: "Title in Title Case"
-metaTitle: "Shorter Search Title"      # optional; 42 characters or fewer
+metaTitle: "Shorter Search Title"      # 40 characters or fewer; needed when title is longer
 description: "140 to 155 characters, written as a reason to click."
 date: "2026-11-05T12:00:00Z"            # a future date holds the post until then
 featuredImage: "/images/posts/my-post-slug.jpg"
@@ -44,6 +44,13 @@ published: true
 - `title`, `description`, and `date` are required. **(checked)**
 - `title` and `metaTitle` never end with a period. A period mid-title is
   fine. **(checked)**
+- The search title is 40 characters or fewer: the site shows `metaTitle` (or
+  `title` when there is no `metaTitle`) followed by " | The Mobility Blog", and
+  Google cuts the whole thing at about 60. A longer `title` is fine on the
+  page as long as `metaTitle` fits. **(checked)**
+- `title`, `metaTitle`, `description`, and `imageAlt` follow the same voice
+  rules as the body: no em dashes, no exclamation points, no bold, no "it's
+  not X, it's Y". **(checked)**
 - `featuredImage` must be `/images/posts/` plus the image's file name.
   **(checked)**
 - `author`: leave it out for Brian's posts; the byline and the About the
@@ -112,9 +119,26 @@ Current posts you can link to:
 (This list is a snapshot. Anything published after it is also a valid link
 target; the check looks at the repo when the queue runs.)
 
+## Revising a Post That Is Already Published
+
+Queue the revised file under the same name as the live post, keep its
+original `date`, and add `dateModified` with the day of the revision:
+
+```yaml
+date: "2026-11-05T12:00:00Z"            # the original publish date, unchanged
+dateModified: "2026-12-23T12:00:00Z"    # the day of this revision
+```
+
+A draft named like a live post with no `dateModified`, or with one older than
+the live post's last change, is rejected rather than allowed to replace it.
+**(checked)** A new post that happens to share a name needs a different file
+name.
+
 ## Before It Goes in the Queue
 
 - File names match, and `featuredImage` matches the image name.
+- `metaTitle` (or `title`, if there is no `metaTitle`) is 40 characters or
+  fewer.
 - Guest post: `author:` set, no typed byline.
 - 1 to 3 tags from the list.
 - Every link points at a real post, topic, page, or full URL.

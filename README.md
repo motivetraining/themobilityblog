@@ -6,11 +6,18 @@ Astro static site, rebuilt off WordPress. Deployed on Vercel at
 ## Commands
 
 ```bash
-bun install
-bun run dev      # local dev
-bun run build    # astro check + astro build
-bun run preview  # preview built output
+npm ci           # install exactly what package-lock.json pins
+npm run dev      # local dev
+npm run build    # astro check + astro build
+npm run preview  # preview built output
 ```
+
+Every library version is pinned in `package-lock.json`. Vercel installs from
+it with `npm ci` (`installCommand` in `vercel.json`), and so does the Drive
+publisher before it builds, so a deploy can't pick up a newer library than
+the one that was tested. To update a library, run `npm update <name>`, build,
+and commit the changed lockfile with it. Don't add a second lockfile
+(`bun.lock` is gitignored for that reason).
 
 ## Adding a post
 
@@ -66,7 +73,7 @@ now only feeds the `articleSection` in the post's structured data.
 served from `/pagefind`. Only post bodies are indexed (the `<article>` with
 `data-pagefind-body`), and results can be filtered by topic. There's nothing to
 run by hand; the index is rebuilt on every deploy. It doesn't exist under
-`bun run dev`, so check search with `bun run build && bun run preview`.
+`npm run dev`, so check search with `npm run build && npm run preview`.
 
 Link to other posts with relative paths (`[What Is Mobility?](/what-is-mobility)`),
 not `https://themobilityblog.com/...` URLs, which bounce through two redirects
@@ -108,7 +115,7 @@ event-scoped custom dimensions (Admin → Custom definitions).
 
 ### Search Console Audit
 
-`bun run audit:gsc` (add `-- --json` for everything) prints what people
+`npm run audit:gsc` (add `-- --json` for everything) prints what people
 searched to find the blog over the last 28 and 90 days, which pages they
 landed on, and the prior 28 days for comparison. The monthly topic-plan
 routine reads it. It needs `GSC_SERVICE_ACCOUNT_KEY` in the environment, and
