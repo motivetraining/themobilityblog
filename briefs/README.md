@@ -28,7 +28,7 @@ Claude should then:
 4. Write `src/content/post/{slug}.md` with `published: false` and
    `featuredImage: "/images/posts/{slug}.jpg"`.
 5. Run the voice checks below against the body. If the network allows it,
-   also run `bun run build`.
+   also run `npm run build`.
 6. Open a PR. In its body, list the target keyword, the word count, every
    source with a note on what it supports, and anything in the brief that
    couldn't be verified and was cut or softened.
@@ -80,7 +80,7 @@ plus the slug plus `.jpg`, `categories` is one of the four known categories,
 ```yaml
 ---
 title: "Title in Title Case"
-metaTitle: "Shorter Search Title"   # 42 characters or fewer; the site appends " | The Mobility Blog"
+metaTitle: "Shorter Search Title"   # 40 characters or fewer; the site appends " | The Mobility Blog"
 description: "Meta description, 140 to 155 characters, containing the target keyword once, written as a reason to click."
 date: "YYYY-MM-DDT12:00:00Z"
 featuredImage: "/images/posts/{slug}.jpg"
@@ -117,6 +117,10 @@ are held to the same standard:
 - No em dashes (`—`) anywhere in the body. Use a comma, a colon, parentheses,
   or two sentences.
 - No exclamation points.
+- The same rules hold for `title`, `metaTitle`, `description`, and `imageAlt`:
+  they are what a search result and a share preview show.
+- The search title (`metaTitle`, or `title` when there is none) is 40
+  characters or fewer, so it fits in 60 with " | The Mobility Blog" added.
 - No bold (`**`) in the body. Italics are fine, sparingly.
 - No "it's not X, it's Y" antithesis constructions. The validator matches
   `it'?s not (just )?[^.]*,? it'?s` case-insensitively. Also avoid the

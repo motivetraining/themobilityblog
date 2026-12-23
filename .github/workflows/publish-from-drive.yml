@@ -40,6 +40,43 @@ jobs:
           DRIVE_PROCESSED_FOLDER_ID: ${{ secrets.DRIVE_PROCESSED_FOLDER_ID }}
         run: python .github/scripts/publish_from_drive.py
 
+      # A post can pass the publisher's checks and still break the site build
+      # (a frontmatter value the site's schema refuses, a tag the site doesn't
+      # know). Vercel only finds that out after the push, with the post already
+      # on main. So the site is built here first, with the library versions
+      # package-lock.json pins, and nothing is pushed unless it builds. Days
+      # with nothing to publish skip all three steps.
+      - name: Check for staged posts
+        id: staged
+        run: |
+          if [[ -n "$(git log origin/main..HEAD 2>/dev/null)" ]]; then
+            echo "new=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-node@v4
+        if: steps.staged.outputs.new == 'true'
+        with:
+          node-version: 22
+
+      - name: Build the site with the staged posts
+        if: steps.staged.outputs.new == 'true'
+        run: |
+          if npm ci && npm run build; then
+            echo "The site builds with the staged posts."
+            exit 0
+          fi
+          {
+            echo "## ⚠️ The site did not build with the staged posts"
+            echo ""
+            echo "Nothing was published. These posts are still in the Drive queue:"
+            echo ""
+            git diff --name-only origin/main..HEAD -- src/content/post | sed 's|.*/|- |'
+            echo ""
+            echo "The error is in this run's log, in the step named Build the site with the staged posts."
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "::error::The site did not build with the staged posts. Nothing was pushed; the posts stay in the Drive queue."
+          exit 1
+
       # main can move while this job runs: a merged pull request, or another
       # push, lands between checkout and push and the push is rejected as a
       # non-fast-forward. The post is then committed locally, thrown away with

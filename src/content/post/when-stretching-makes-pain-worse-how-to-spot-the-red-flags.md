@@ -16,7 +16,7 @@ tags:
 published: true
 ---
 
-***Editor's Note: **I think it's important for you to read our article ([What Is Mobility?](/what-is-mobility)), as it's a good primer for this conversation. A lot of what David is describing below is on the other end of the mobility spectrum (i.e., hypermobility). People often associate mobility with having a lot of range of motion, but in our world, mobility also means **controlling **range of motion. *
+***Editor's Note:** I think it's important for you to read our article ([What Is Mobility?](/what-is-mobility)), as it's a good primer for this conversation. A lot of what David is describing below is on the other end of the mobility spectrum (i.e., hypermobility). People often associate mobility with having a lot of range of motion, but in our world, mobility also means **controlling** range of motion.*
 
 *Dig in.*
 

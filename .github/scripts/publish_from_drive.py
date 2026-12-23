@@ -76,6 +76,16 @@ SCHEMA_FIELDS = {
 # Spellings seen for the last-updated date, in case a queued draft uses one.
 UPDATED_DATE_ALIASES = ("DateModified", "date_modified", "modifiedDate", "lastModified", "updatedDate")
 
+# src/pages/[slug].astro renders <title> as "{metaTitle or title} | The Mobility
+# Blog". Google cuts a title at about 60 characters, so that is the budget for
+# the whole string, suffix included.
+TITLE_SUFFIX = " | The Mobility Blog"
+MAX_SEARCH_TITLE = 60
+
+# Frontmatter that ships as prose a reader or a search result shows, so it is
+# held to the same voice rules as the body.
+PROSE_FIELDS = ("title", "metaTitle", "description", "imageAlt")
+
 QUEUE_FOLDER_ID = os.environ["DRIVE_QUEUE_FOLDER_ID"]
 PROCESSED_FOLDER_ID = os.environ["DRIVE_PROCESSED_FOLDER_ID"]
 
@@ -259,17 +269,17 @@ def validate(fm, body, image_name, md_name):
     if raw_modified is not None and coerce_date(raw_modified) is None:
         errors.append(f"Invalid dateModified format: {raw_modified}")
 
-    # Voice rule checks against body only.
-    if "—" in body:
-        errors.append("Em dash found in body")
-    # "![" is Markdown image syntax, not an exclamation point.
-    if re.search(r"!(?!\[)", body):
-        errors.append("Exclamation point found in body")
-    if "**" in body:
-        errors.append("Bold markdown found in body")
+    # Voice rules, against the body and against the frontmatter a reader sees.
+    # A body-only check let an em dash or an exclamation point through in a
+    # title or a meta description, which is the text a search result shows.
+    errors.extend(voice_errors(body, "body"))
+    for field in PROSE_FIELDS:
+        value = fm.get(field)
+        if isinstance(value, str):
+            errors.extend(voice_errors(value, field))
 
-    if re.search(r"it'?s not (just )?[^.]*,? it'?s", body, re.IGNORECASE):
-        errors.append("Antithesis construction found in body (not X, it's Y)")
+    errors.extend(check_search_title(fm))
+    errors.extend(check_overwrite(fm, md_stem))
 
     for line in body.split("\n"):
         stripped = line.lstrip()
@@ -281,6 +291,81 @@ def validate(fm, body, image_name, md_name):
     errors.extend(check_authorship(fm, body))
 
     return errors
+
+
+def voice_errors(text, where):
+    """The house voice rules for one piece of text; `where` names it in the report."""
+    errors = []
+    if "—" in text:
+        errors.append(f"Em dash found in {where}")
+    # "![" is Markdown image syntax, not an exclamation point.
+    if re.search(r"!(?!\[)", text):
+        errors.append(f"Exclamation point found in {where}")
+    if "**" in text:
+        errors.append(f"Bold markdown found in {where}")
+    if re.search(r"it'?s not (just )?[^.]*,? it'?s", text, re.IGNORECASE):
+        errors.append(f"Antithesis construction found in {where} (not X, it's Y)")
+    return errors
+
+
+def check_search_title(fm):
+    """Keep the <title> the site will render inside Google's 60 characters.
+
+    The site adds " | The Mobility Blog" to metaTitle, or to title when there
+    is no metaTitle, so the article half has 40 characters to work with.
+    """
+    base = str(fm.get("metaTitle") or fm.get("title") or "").strip()
+    rendered = f"{base}{TITLE_SUFFIX}"
+    if not base or len(rendered) <= MAX_SEARCH_TITLE:
+        return []
+    room = MAX_SEARCH_TITLE - len(TITLE_SUFFIX)
+    field = "metaTitle" if fm.get("metaTitle") else "title"
+    fix = (
+        f"shorten metaTitle to {room} characters or fewer"
+        if field == "metaTitle"
+        else f"add a metaTitle of {room} characters or fewer (the title on the page can stay as it is)"
+    )
+    return [
+        f"Search title is {len(rendered)} characters, over the {MAX_SEARCH_TITLE} Google shows: "
+        f"'{rendered}'. The {field} is {len(base)} characters; {fix}"
+    ]
+
+
+def check_overwrite(fm, md_stem):
+    """Refuse to replace a live post unless the draft says it is a revision.
+
+    The file name is the address, so a queued draft named like a post that is
+    already published would replace it without a word. A revision is told
+    apart by dateModified, which the site's own rules ask for on any revised
+    post: the draft has to carry one, and it cannot be older than the last
+    change already live, or a stale copy would undo a newer edit. A draft
+    replacing an unpublished file (published: false) is a first publish, not
+    a revision, and passes.
+    """
+    live_path = POSTS_DIR / f"{md_stem}.md"
+    if not live_path.exists():
+        return []
+    live_fm, _, err = parse_frontmatter(live_path.read_bytes())
+    if err or not isinstance(live_fm, dict):
+        live_fm = {}
+    if live_fm.get("published") is False:
+        return []
+
+    draft_modified = coerce_date(fm.get("dateModified")) if fm.get("dateModified") is not None else None
+    if draft_modified is None:
+        return [
+            f"A post is already published at /{md_stem} and this draft would replace it. "
+            "If this is a revision of that post, add dateModified: with today's date and keep "
+            "its original date:. If it is a new post, rename both files"
+        ]
+    live_changed = coerce_date(live_fm.get("dateModified") or live_fm.get("date"))
+    if live_changed is not None and draft_modified.date() < live_changed.date():
+        return [
+            f"The post at /{md_stem} was last changed on {live_changed:%Y-%m-%d}, after this draft's "
+            f"dateModified ({draft_modified:%Y-%m-%d}), so the draft looks older than what is live. "
+            "Start from the live post, or set dateModified to today's date if this draft is the newer one"
+        ]
+    return []
 
 
 def check_links(body, md_stem):
