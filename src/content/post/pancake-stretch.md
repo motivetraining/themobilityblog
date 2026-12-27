@@ -38,7 +38,7 @@ I won't repeat the stretching research in full here, because I went through it i
 
 When a position is never used outside the stretch, the nervous system has little reason to keep allowing more of it. It's still a position the body can't produce force in, and that's exactly the kind of range it tends to guard. People push harder, hold longer, and still find the floor about where it was last month.
 
-What happens when you stop is telling too. A 2025 meta-analysis of stretching programs lasting 5 to 15 weeks found that range of motion stayed above where people started after they stopped training, but that 2 to 6 weeks off was enough to lose some of what they'd gained [(1)](https://doi.org/10.1186/s40798-025-00935-5). The authors concluded that keeping the gains takes ongoing work of some kind. Range that your life never uses has to be maintained on purpose, indefinitely. That's a fine deal if you need the range. It's a hard one to keep up if you don't.
+What happens when you stop is telling too. A 2025 meta-analysis of stretching programs lasting 5 to 15 weeks found that range of motion stayed above where people started after they stopped training, but that 2 to 6 weeks off was enough to lose some of what they'd gained [(1)](https://doi.org/10.1186/s40798-025-00935-5). The authors concluded that keeping the gains takes ongoing work of some kind. Range that your life never uses [has to be maintained on purpose](/fitness-is-something-you-maintain), indefinitely. That's a fine deal if you need the range. It's a hard one to keep up if you don't.
 
 ## What a Better Goal Looks Like
 

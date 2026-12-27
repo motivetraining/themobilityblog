@@ -30,7 +30,7 @@ Articular cartilage has no direct blood supply. It's fed largely by [diffusion f
 
 Now, that literature is about immobilization, not about the difference between someone who does daily CARs and someone who walks and lifts. Nobody has shown that a thirty-second hip rotation nourishes cartilage in a way a set of squats doesn't. What the immobilization work supports is narrower and still useful: the tissue depends on being taken somewhere, and the positions it never visits are the positions it stops being prepared for.
 
-The relevant point for a coach is which parts of the range go unvisited. Most adults spend their day in a narrow band of hip flexion and almost no hip extension, no meaningful internal rotation, and no combination of the two. Training doesn't usually fix that; a squat, a deadlift, and a lunge all live inside the sagittal plane band the person already occupies. The end range of the arc is the part of the joint's territory nothing else in the week touches. A CAR is one of the few practices that goes there on purpose, every day, without requiring the joint to also tolerate load.
+The relevant point for a coach is which parts of the range go unvisited. Most adults spend their day in a narrow band of hip flexion and [almost no hip extension](/hip-extension), no meaningful internal rotation, and no combination of the two. Training doesn't usually fix that; a squat, a deadlift, and a lunge all live inside the sagittal plane band the person already occupies. The end range of the arc is the part of the joint's territory nothing else in the week touches. A CAR is one of the few practices that goes there on purpose, every day, without requiring the joint to also tolerate load.
 
 ## What the Nervous System Is Getting Out of It
 
@@ -58,7 +58,7 @@ The most common failure is expecting range to change. CARs maintain what you hav
 
 The second failure is speed. Once CARs become a chore inside a warm-up, they get faster, the tension drops out, the neighboring joints start helping, and what remains is a joint circle wearing the name. At that point, the practice has lost both its training effect and its diagnostic value, which is a strange thing to keep doing every day.
 
-The third is the drift toward CARs as the practice rather than the entry point to one. This is the pattern I keep running into with every method that works: the tool gets treated as the answer, and the person doing it stops asking what it's for. This blog has already made the case that [mobility isn't a warm-up](/mobility-isnt-a-warm-up-its-the-work), and that a daily CARs routine performed without follow-on loading is a version of the same problem, just with better technique.
+The third is the drift toward CARs as the practice rather than the entry point to one. This is the pattern I keep running into with every method that works: [the tool gets treated as the answer](/when-the-method-becomes-the-answer), and the person doing it stops asking what it's for. This blog has already made the case that [mobility isn't a warm-up](/mobility-isnt-a-warm-up-its-the-work), and that a daily CARs routine performed without follow-on loading is a version of the same problem, just with better technique.
 
 ## Who Needs a Different Approach
 

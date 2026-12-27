@@ -30,7 +30,7 @@ Capacity is usable range of motion for a specific task.
 
 That last part matters because the goal post is different for everyone. It’s one of the reasons mobility talk gets weird online. People want concrete rules for what someone “should” be able to do, but there isn’t one universal target that fits every body and every goal.
 
-If you want to be generally fit, your needs are different than someone like me who wants to kickbox and stay strong. If I plan on throwing higher kicks, I probably need more hip options than most people consider “functional.” I might not need full splits, but I should be closer than the average gym-goer if head-kicking is part of the plan.
+If you want to be generally fit, your needs are different than someone like me who wants to kickbox and stay strong. If I plan on throwing higher kicks, I probably need more hip options than most people consider “functional.” [I might not need full splits](/pancake-stretch), but I should be closer than the average gym-goer if head-kicking is part of the plan.
 
 So no, mobility isn’t a category.
 

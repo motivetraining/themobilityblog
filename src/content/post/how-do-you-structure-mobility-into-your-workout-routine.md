@@ -22,7 +22,7 @@ The answers varied. The underlying logic, across very different training context
 
 ## Prime, Reinforce, Load
 
-The most common mistake people make with mobility is treating it like a checkbox. Five minutes of stretching before a session, then on to the real work. Dr. Jamie Bovay, owner of [KinetikChain Physical Therapy](https://kinetikchaindenver.com/) in Denver, described a different approach.
+The most common mistake people make with mobility is treating it like a checkbox. [Five minutes of stretching before a session](/static-vs-dynamic-stretching), then on to the real work. Dr. Jamie Bovay, owner of [KinetikChain Physical Therapy](https://kinetikchaindenver.com/) in Denver, described a different approach.
 
 > I start with full-body dynamic movements and eventually target more specific movements, such as single-joint rotations. After I've primed my brain for the movements and improved my range of motion, I use my workout to reinforce it and focus on control within that range for the first set. After that, I start adding more weight to start to build strength in the new ranges of motion.
 

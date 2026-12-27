@@ -1,5 +1,6 @@
 ---
 title: 'Active Mobility, Flexibility, and Rehearsal Sets: Which Goal Are You Solving?'
+metaTitle: Mobility, Flexibility, or Rehearsal Set?
 description: "An ankle drill, a calf stretch, and a practice squat can all get called mobility work. Naming each one's goal changes how you coach it and read the research."
 date: '2026-11-04T00:00:00Z'
 featuredImage: /images/posts/active-mobility-flexibility-rehearsal-sets.jpg

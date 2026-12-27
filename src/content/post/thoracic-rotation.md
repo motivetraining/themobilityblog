@@ -23,7 +23,7 @@ The upper back usually stops rotating because it has lost segmentation: the abil
 
 The thoracic spine, the twelve vertebrae between your neck and your lower back, is where most of the trunk's rotation is supposed to come from. In a lab study that tested every thoracic segment individually, rotation was the direction with the most range, about 10 to 12 degrees per segment through the upper and middle thoracic spine, with flexion and extension the least [(1)](https://doi.org/10.1371/journal.pone.0177823). A systematic review of studies in living adults found the middle of the thoracic spine, roughly T4 to T8, contributed the most to rotation [(2)](https://doi.org/10.1016/j.jbiomech.2018.07.041).
 
-The same review found that thoracic range of motion fell by about 5 degrees per decade in every direction as people aged, while the curve of the upper back increased. Some of that is structural aging. Some of it, in my view, is what happens to any range that goes unused for decades.
+The same review found that thoracic range of motion fell by about 5 degrees per decade in every direction as people aged, while the curve of the upper back increased. Some of that is structural aging. Some of it, in my view, is [what happens to any range that goes unused for decades](/fitness-is-something-you-maintain).
 
 ## Why It Stops
 
@@ -41,7 +41,7 @@ So the order matters. First, learn to flex and extend the spine segment by segme
 
 ## What That Looks Like in Practice
 
-Spinal CARs are usually where the first step starts. Done slowly, they show exactly which sections move and which don't, and they give the stuck sections something to practice. I wrote more about how we use them in [What CARs Are Actually For](/what-cars-are-actually-for). Loading flexion and extension comes next, slowly and with intent. Rotation, when it arrives, gets trained the same way any end range does: contracted into, strengthened at the end, and then used in movement.
+Spinal CARs are usually where the first step starts. Done slowly, they show exactly which sections move and which don't, and they give the stuck sections something to practice. I wrote more about how we use them in [What CARs Are Actually For](/what-cars-are-actually-for). [Loading flexion](/jefferson-curl) and extension comes next, slowly and with intent. Rotation, when it arrives, gets trained the same way any end range does: contracted into, strengthened at the end, and then used in movement.
 
 None of this is quick. Building segmentation through a spine that has moved as a block for twenty years takes months, and it's the kind of work that's easier to do well with someone watching. It's a central part of what we do in [KINSTRETCH Online](https://www.movewithpurpose.com/kinstretch-online).
 

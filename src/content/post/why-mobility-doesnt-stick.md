@@ -24,7 +24,7 @@ Range you don't train is range you're renting.
 
 ## Hip Extension as the Worked Example
 
-Hip extension is a useful area to focus on because almost nobody trains it directly. People stretch their hip flexors all the time. The couch stretch, the kneeling lunge, and the half-kneeling position with the back hip driven forward. Most lifters and most general trainees have done some version of these for years and ended up roughly where they started.
+[Hip extension](/hip-extension) is a useful area to focus on because almost nobody trains it directly. People stretch their hip flexors all the time. The couch stretch, the kneeling lunge, and the half-kneeling position with the back hip driven forward. Most lifters and most general trainees have done some version of these for years and ended up roughly where they started.
 
 The reason is structural. The hip flexors get stretched, but hip extension as a usable range gets no training stimulus afterward. Walking produces extension, but most people walk with such a short stride and so little posterior drive that they never approach end range. Running gets closer, but most recreational runners load the extension passively rather than actively. Squatting, deadlifting, and lunging all happen in front of the body. The training week is full of hip flexion work. End-range hip extension shows up in the warm-up and never again.
 
