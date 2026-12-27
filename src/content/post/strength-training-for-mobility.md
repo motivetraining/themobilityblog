@@ -1,6 +1,6 @@
 ---
 title: Strength Training Is Mobility Training, Up to a Point
-metaTitle: 'Strength Training for Mobility: The Limit'
+metaTitle: Strength Training for Mobility
 description: Lifting through full range builds range, but strength stays specific
   to where you train it. Where that leaves gaps, and how end-range work fills them.
 date: '2026-12-08T12:00:00Z'

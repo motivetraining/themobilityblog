@@ -44,7 +44,7 @@ The first is available range, meaning how far the joint can physically go. That'
 
 The second is strength at that range. A muscle working near the end of its range is at a mechanical disadvantage, and most training never asks it to produce force out there. If you can reach a position but can't produce any meaningful force in it, you have access without ownership. That's the range that disappears first when load, speed, or fatigue show up.
 
-The third is control, which is really the nervous system's willingness to let you go there. Your body is protective by design. If it doesn't trust that you can handle a position (because you've never been strong in it, or because it's tied to a memory of pain), it will limit how far you go, often by ramping up muscle tension well before the tissue reaches its actual limit. I'd argue a lot of what people call tightness is this kind of guarding.
+The third is control, which is really the nervous system's willingness to let you go there. Your body is protective by design. If it doesn't trust that you can handle a position (because you've never been strong in it, or because it's tied to a memory of pain), it will limit how far you go, often by ramping up muscle tension well before the tissue reaches its actual limit. I'd argue a lot of [what people call tightness](/what-we-mean-when-we-say-tight) is this kind of guarding.
 
 This is why stretching on its own so often stalls. It can work on the first component, and it can raise your tolerance to the stretch, but it does very little for the second and third. The joint learns that it can be put somewhere. It never learns that it can work there.
 

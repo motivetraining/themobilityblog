@@ -27,7 +27,7 @@ The 90/90 is a seated hip rotation position: both knees bent to roughly 90 degre
 
 Treat those angles as a starting point. If you can't sit comfortably, change the position until you can reach what you're going for: sit on a block, close the angles, or shift your weight toward the hip you're trying to work. Sometimes that means bringing the feet in until they come close to touching the other leg's thigh, so the position is closer to a 45/45 than a 90/90. A 90/90 that looks textbook but has you fighting the whole time isn't training much of anything.
 
-On the knees: your shins don't have to lie flat on the floor. Forcing a shin down is one of the fastest ways to twist the knee to make up for rotation the hip doesn't have yet. Let the foot or knee lift a little and let the hip earn its way down over time.
+On the knees: your shins don't have to lie flat on the floor. Forcing a shin down is one of the fastest ways to [twist the knee to make up for rotation the hip doesn't have yet](/knee-rotation). Let the foot or knee lift a little and let the hip earn its way down over time.
 
 ## What You Should Feel
 
@@ -43,7 +43,7 @@ You'll also see this position called a 90/90 hip flexor stretch or a 90/90 hip o
 
 It's tempting to think of the 90/90 as a way to work both hips at once, since each leg is in a different rotation. In practice, you'll usually be focusing on one hip at a time. What the position gives you is an easy way to switch between the two, so you can work rotation on both sides, in both directions, without getting up off the floor.
 
-It also tends to be revealing. I wouldn't use the 90/90 as a test to decide if someone is "tight," but if one hip is limited, sitting in it will usually make that obvious. Most often, the limited side is the back hip, because internal rotation is the range people lose first. I go into why that happens, and when limited rotation might be structural rather than trainable, in [Hip Internal Rotation: The Range Most People Lose](/hip-internal-rotation-the-range-most-people-lose). If you want a cleaner read on where your controlled rotation ends, a [hip CAR](/what-cars-are-actually-for) is a better assessment than the 90/90 itself.
+It also tends to be revealing. I wouldn't use the 90/90 as a test to [decide if someone is "tight,"](/what-we-mean-when-we-say-tight) but if one hip is limited, sitting in it will usually make that obvious. Most often, the limited side is the back hip, because internal rotation is the range people lose first. I go into why that happens, and when limited rotation might be structural rather than trainable, in [Hip Internal Rotation: The Range Most People Lose](/hip-internal-rotation-the-range-most-people-lose). If you want a cleaner read on where your controlled rotation ends, a [hip CAR](/what-cars-are-actually-for) is a better assessment than the 90/90 itself.
 
 It's also worth knowing how much hips vary between people. In one study of 105 healthy men aged 30 to 40, passive internal rotation ranged from 20 to 50 degrees and external rotation from 10 to 55, and the authors cautioned that individual variation was large enough that normal values should be used with care [(1)](https://actaorthop.org/actao/article/download/28654/33535/82106). Two people can do everything right and still look completely different in this position. Compare your own sides, and your own progress over time, rather than chasing a photo.
 

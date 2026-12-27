@@ -65,7 +65,7 @@ If most of the change in a session comes from tolerance, the muscle hasn't becom
 
 ## What the Research Says
 
-On range of motion, PNF holds up well. The largest meta-analysis on long-term stretching pooled 77 studies with 3,870 participants and found that PNF and static stretching both produced bigger range gains than ballistic or dynamic stretching (2). It also found no significant difference between PNF and static stretching (2). The PNF effect size came out slightly higher, but not by enough to call it a different result, and earlier reviews have disagreed about which of the two comes out ahead (2). A meta-analysis focused on hamstrings found hold-relax and contract-relax clearly beat doing nothing, with conflicting results against static stretching (3).
+On range of motion, PNF holds up well. The largest meta-analysis on long-term stretching pooled 77 studies with 3,870 participants and found that PNF and static stretching both produced [bigger range gains than ballistic or dynamic stretching](/static-vs-dynamic-stretching) (2). It also found no significant difference between PNF and static stretching (2). The PNF effect size came out slightly higher, but not by enough to call it a different result, and earlier reviews have disagreed about which of the two comes out ahead (2). A meta-analysis focused on hamstrings found hold-relax and contract-relax clearly beat doing nothing, with conflicting results against static stretching (3).
 
 So PNF is about as good as static stretching for building range, and both beat swinging your legs around. How much of either it takes to move the needle is covered in [how much stretching it takes to change your range](/how-much-stretching-does-it-take-to-change-your-range).
 

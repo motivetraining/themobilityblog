@@ -1,6 +1,6 @@
 ---
 title: "What Coaches and Clinicians Say Mobility Means to Them"
-metaTitle: "What Mobility Means to Coaches: A Roundup"
+metaTitle: "What Mobility Means to Coaches"
 description: "Coaches, clinicians and trainers explain what mobility means in their own work: control, independence, safety, adaptability, confidence and longevity."
 date: "2026-02-12T15:06:53Z"
 dateModified: "2026-11-25T12:00:00Z"
