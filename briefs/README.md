@@ -269,8 +269,6 @@ actual queries after 6 to 8 weeks and revise the headings and intro to match.
 | 02 | [Shoulder mobility exercises](02-shoulder-mobility-exercises.md) | shoulder mobility exercises | 7,200 | 36 |
 | 03 | [Thoracic spine mobility](03-thoracic-spine-mobility.md) | thoracic mobility exercises | 2,000 | 29 |
 | 04 | [PAILs and RAILs explained](04-pails-and-rails.md) | pails and rails | 650 | n/a |
-| 05 | [What is FRC?](05-functional-range-conditioning.md) | functional range conditioning | 960 | n/a |
-| 06 | [What is Kinstretch?](06-kinstretch.md) | kinstretch | 670 | 18 |
 | 07 | [Mobility for older adults](07-mobility-exercises-for-older-adults.md) | mobility exercises for seniors | 630 | 21 |
 | 08 | [Hip flexor mobility](08-hip-flexor-mobility.md) | hip flexor mobility exercises | 550 | 26 |
 | 09 | [Strength training for mobility](09-strength-training-for-mobility.md) | mobility strength training | 360 | 26 |
@@ -279,6 +277,12 @@ actual queries after 6 to 8 weeks and revise the headings and intro to match.
 | 15 | [The world's greatest stretch](15-worlds-greatest-stretch.md) | world's greatest stretch | 18,200 | 35 |
 | 16 | [Adductor stretches](16-adductor-stretch.md) | adductor stretch | 9,600 | 25 |
 | 17 | [Overcoming isometrics](17-overcoming-isometrics.md) | overcoming isometrics | 1,300 | 17 |
+
+Briefs 05 (What is FRC?) and 06 (What is Kinstretch?) were dropped on
+2026-12-28 (Brian): the Motive site already answers both, and a second page
+here would compete with it. Link to
+[Functional Range Conditioning](https://www.movewithpurpose.com/functional-range-conditioning)
+and [KINSTRETCH](https://www.movewithpurpose.com/kinstretch) there instead.
 
 Briefs 14 to 17 come from the December 2026 topic plan (Mangools, US,
 pulled 2026-12-02).
