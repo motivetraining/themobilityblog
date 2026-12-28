@@ -102,7 +102,8 @@ set. Don't use the hip flexor as a worked example; link it instead.
 `/why-mobility-doesnt-stick`, `/what-cars-are-actually-for`,
 `/isometrics-infinite-tension-infinite-potential`,
 `/when-stretching-makes-pain-worse-how-to-spot-the-red-flags`, brief 01,
-brief 05, `/what-is-mobility`.
+`/what-is-mobility`. For FRC itself, link the Motive site:
+https://www.movewithpurpose.com/functional-range-conditioning
 
 ## Sources to Start From (verify each)
 
