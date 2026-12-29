@@ -3,7 +3,7 @@ title: "Privacy Policy"
 description: "How The Mobility Blog handles visitor data: what Google Analytics collects, which cookies it sets, how to opt out, and what we never do (ads, selling data)."
 ---
 
-Last updated: November 2026
+Last updated: December 2026
 
 This policy explains what information The Mobility Blog collects from visitors and how it's used.
 
@@ -25,7 +25,9 @@ We do not run ads or sell visitor data.
 
 ## Contact Forms and Email
 
-If you email us directly (for example, through the [Write With Us](/write-with-us) page), we receive whatever you choose to send us — your email address, name, and message content. We use this only to respond to you and don't share it with third parties.
+If you use the form on the [Write With Us](/write-with-us) page, we receive what you enter: your name, email address, and pitch or message. It passes through our hosting provider (Vercel) and an automation service (Zapier) on its way to our email, which is run by Google. If you email us, we receive your address and whatever you write.
+
+We use this only to read and respond to what you sent. We don't sell it or share it with anyone else.
 
 ## External Links
 
@@ -37,4 +39,4 @@ We may update this policy as the site changes. Check back here for the current v
 
 ## Questions
 
-If you have questions about this policy, email [brian@movewithpurpose.com](mailto:brian@movewithpurpose.com).
+If you have questions about this policy, or want us to delete something you sent, use [the form on the Write With Us page](/write-with-us#form) and choose "A question, correction, or privacy request."

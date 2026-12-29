@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
 import BaseLayout from "@/layouts/BaseLayout.astro";
+import PitchForm from "@/components/PitchForm.astro";
 
 export async function getStaticPaths() {
   const pages = await getCollection("page");
@@ -30,6 +31,7 @@ const canonical = `https://www.themobilityblog.com/${page.id}`;
       <div class="prose prose-slate sm:prose-lg max-w-prose prose-headings:scroll-mt-24 prose-p:leading-[1.8]">
         <Content />
       </div>
+      {page.id === "write-with-us" && <PitchForm />}
     </div>
   </article>
 </BaseLayout>

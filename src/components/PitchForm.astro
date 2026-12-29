@@ -1,0 +1,172 @@
+---
+// The form on /write-with-us. It posts to src/pages/api/pitch.ts, which repeats
+// every check here and sets the limits; keep the two in step.
+//
+// Until PITCH_WEBHOOK_URL is set on Vercel there is nowhere to send a pitch, so
+// the page says pitches are closed instead of showing a form that can't work.
+const open = Boolean(process.env.PITCH_WEBHOOK_URL) || import.meta.env.DEV;
+
+const label = "block font-semibold text-slate-900";
+const hint = "mt-1 text-sm text-slate-600";
+const input =
+  "mt-2 block w-full rounded-lg border border-slate-400 bg-white px-3.5 py-2.5 text-base text-slate-900 focus:border-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-700/30";
+---
+
+{
+  !open ? (
+    <p id="form" class="mt-10 max-w-prose rounded-xl bg-slate-100 p-6 text-slate-700">
+      The form is closed at the moment. Please check back soon.
+    </p>
+  ) : (
+    <section id="form" class="mt-10 max-w-prose scroll-mt-24">
+      <noscript>
+        <p class="mb-6 rounded-xl bg-slate-100 p-6 text-slate-700">This form needs JavaScript to send.</p>
+      </noscript>
+      <form id="pitch-form" class="space-y-7" method="post" action="/api/pitch">
+        <fieldset>
+          <legend class={label}>What are you sending?</legend>
+          <div class="mt-3 flex flex-wrap gap-x-8 gap-y-3 text-slate-800">
+            <label class="flex items-center gap-2.5">
+              <input type="radio" name="kind" value="pitch" checked class="h-4 w-4 accent-teal-700" />
+              An article pitch
+            </label>
+            <label class="flex items-center gap-2.5">
+              <input type="radio" name="kind" value="message" class="h-4 w-4 accent-teal-700" />
+              A question, correction, or privacy request
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="grid gap-7 sm:grid-cols-2">
+          <div>
+            <label class={label} for="pf-name">Your name</label>
+            <input class={input} id="pf-name" name="name" autocomplete="name" required minlength="2" maxlength="100" />
+          </div>
+          <div>
+            <label class={label} for="pf-email">Email</label>
+            <input class={input} id="pf-email" name="email" type="email" autocomplete="email" required maxlength="200" />
+          </div>
+        </div>
+
+        <fieldset data-kind="pitch">
+          <legend class="sr-only">Your pitch</legend>
+          <div class="space-y-7">
+            <div>
+              <label class={label} for="pf-credentials">Credentials</label>
+              <p class={hint} id="pf-credentials-hint">Certifications, degrees, or licenses, and how long you've been coaching or treating.</p>
+              <input class={input} id="pf-credentials" name="credentials" aria-describedby="pf-credentials-hint" required minlength="2" maxlength="300" />
+            </div>
+            <div>
+              <label class={label} for="pf-clients">Who do you coach or treat?</label>
+              <p class={hint} id="pf-clients-hint">The people you work with, and where.</p>
+              <input class={input} id="pf-clients" name="clients" aria-describedby="pf-clients-hint" required minlength="10" maxlength="500" />
+            </div>
+            <div>
+              <label class={label} for="pf-work">Link to your work</label>
+              <p class={hint} id="pf-work-hint">Your practice, a staff page, or something you've written.</p>
+              <input class={input} id="pf-work" name="work" type="url" placeholder="https://" aria-describedby="pf-work-hint" required maxlength="500" />
+            </div>
+            <div>
+              <label class={label} for="pf-topic">Proposed topic</label>
+              <input class={input} id="pf-topic" name="topic" required minlength="5" maxlength="150" />
+            </div>
+            <div>
+              <label class={label} for="pf-outline">Outline</label>
+              <p class={hint} id="pf-outline-hint">Your main argument, how you'd build it, and what from your own practice backs it up. At least 200 characters.</p>
+              <textarea class={input} id="pf-outline" name="outline" rows="8" aria-describedby="pf-outline-hint" required minlength="200" maxlength="6000" />
+            </div>
+            <div>
+              <label class={label} for="pf-links">Any company, product, or site you'd want linked?</label>
+              <p class={hint} id="pf-links-hint">Include your own. If there aren't any, write "None".</p>
+              <input class={input} id="pf-links" name="links" aria-describedby="pf-links-hint" required minlength="2" maxlength="500" />
+            </div>
+            <label class="flex items-start gap-3 text-slate-800">
+              <input type="checkbox" name="agree" required class="mt-1 h-4 w-4 shrink-0 accent-teal-700" />
+              <span>I'd write this myself, from my own practice. It isn't a paid post, a link placement, or a pitch on someone else's behalf.</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset data-kind="message" hidden disabled>
+          <legend class="sr-only">Your message</legend>
+          <label class={label} for="pf-message">Message</label>
+          <textarea class={input} id="pf-message" name="message" rows="6" required minlength="10" maxlength="6000" />
+        </fieldset>
+
+        {/* Hidden from people and screen readers; bots tend to fill it in. */}
+        <div class="absolute -left-[9999px]" aria-hidden="true">
+          <label for="pf-fax">Leave this empty</label>
+          <input id="pf-fax" name="fax" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <div>
+          <button
+            type="submit"
+            disabled
+            class="rounded-lg bg-teal-700 px-6 py-3 font-semibold text-white hover:bg-teal-800 disabled:cursor-not-allowed disabled:opacity-60"
+          >
+            Send
+          </button>
+          <p id="pitch-error" role="alert" class="mt-4 font-medium text-red-700" />
+        </div>
+      </form>
+      <div id="pitch-sent" hidden tabindex="-1" class="rounded-xl bg-teal-50 p-6 text-slate-800 focus:outline-none">
+        <p class="text-lg font-semibold text-slate-900">Thanks, it's in.</p>
+        <p class="mt-2">If it's a fit, you'll hear back by email. We can't reply to every pitch.</p>
+      </div>
+    </section>
+  )
+}
+
+<script>
+  const form = document.querySelector<HTMLFormElement>("#pitch-form");
+  if (form) {
+    const opened = performance.now();
+    const button = form.querySelector<HTMLButtonElement>("button[type=submit]")!;
+    const error = document.querySelector<HTMLElement>("#pitch-error")!;
+    const sent = document.querySelector<HTMLElement>("#pitch-sent")!;
+    const failed = "We couldn't send that just now. Please try again later.";
+
+    // Only the chosen half is shown, required, and sent.
+    const showKind = () => {
+      const kind = new FormData(form).get("kind");
+      form.querySelectorAll<HTMLFieldSetElement>("fieldset[data-kind]").forEach((set) => {
+        set.hidden = set.disabled = set.dataset.kind !== kind;
+      });
+    };
+    form.querySelectorAll("input[name=kind]").forEach((radio) => radio.addEventListener("change", showKind));
+    showKind(); // the browser may restore an earlier choice on reload
+    button.disabled = false;
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      error.textContent = "";
+      const data = new FormData(form);
+      button.disabled = true;
+      button.textContent = "Sending…";
+      try {
+        const response = await fetch(form.action, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            ...Object.fromEntries(data),
+            agree: data.has("agree"),
+            seconds: (performance.now() - opened) / 1000,
+          }),
+        });
+        if (response.ok) {
+          form.hidden = true;
+          sent.hidden = false;
+          sent.focus();
+          return;
+        }
+        const body = await response.json().catch(() => null);
+        error.textContent = body?.error ?? failed;
+      } catch {
+        error.textContent = failed;
+      }
+      button.disabled = false;
+      button.textContent = "Send";
+    });
+  }
+</script>
