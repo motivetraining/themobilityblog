@@ -1,8 +1,8 @@
 import type { APIRoute } from "astro";
 
 // Receives the form on /write-with-us (src/components/PitchForm.astro), checks
-// it, and forwards it to a private Zapier webhook that files it in Gmail under
-// the "Blog Pitches" label. The webhook address lives in the PITCH_WEBHOOK_URL
+// it, and forwards it to a private Zapier webhook that puts it in Brian's inbox
+// with the "Blog Pitches" label. The webhook address lives in the PITCH_WEBHOOK_URL
 // environment variable on Vercel: anyone who has it can skip these checks, so
 // keep it out of the repo and out of anything sent to the browser.
 export const prerender = false;

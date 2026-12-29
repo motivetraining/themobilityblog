@@ -79,8 +79,8 @@ run by hand; the index is rebuilt on every deploy. It doesn't exist under
 
 The form on `/write-with-us` is `src/components/PitchForm.astro`. It posts to
 `src/pages/api/pitch.ts` (the site's one server function), which checks the
-submission and forwards it to a private Zapier workflow that files it in Gmail
-under the "Blog Pitches" label, outside the inbox.
+submission and forwards it to a private Zapier workflow that puts it in Brian's
+Gmail inbox with the "Blog Pitches" label.
 
 The workflow's webhook address is the `PITCH_WEBHOOK_URL` environment variable
 on Vercel (Production and Preview). It's read when the page is built and again
@@ -193,8 +193,5 @@ following `briefs/README.md`."
 - `src/content/page/` holds the About and Write With Us pages, rendered by
   `src/pages/[page].astro`.
 - The original "Write With Us" page had a Jetpack contact form (name, email,
-  message). Jetpack forms don't exist outside WordPress, so it's replaced here
-  with a plain `mailto:` link. If you want a real submit-to-inbox form, that
-  needs a backend (a Vercel serverless function, Formspree, or a Zapier
-  webhook like the one `motive-training` uses) — a decision for later, not
-  blocking launch.
+  message). Jetpack forms don't exist outside WordPress, so it's been
+  replaced by the form described under Pitch Form.
