@@ -16,10 +16,13 @@ import { rehypeContent } from "./src/lib/rehype-content.mjs";
 // - lastmod comes from the post's article:modified_time, so search engines
 //   can tell which posts were revised and are worth recrawling.
 // The sitemap integration runs before the Vercel adapter moves dist/.
+// Pages are built into dist/client rather than dist/ because the site has a
+// server function (src/pages/api/pitch.ts).
 function builtHtml(url) {
   const path = new URL(url).pathname.replace(/\/$/, "");
-  const file = `dist${path || ""}/index.html`;
-  return existsSync(file) ? readFileSync(file, "utf8") : existsSync(`dist${path}.html`) ? readFileSync(`dist${path}.html`, "utf8") : "";
+  const file = [`dist/client${path}/index.html`, `dist/client${path}.html`].find((f) => existsSync(f));
+  if (!file) throw new Error(`Sitemap: no built page found for ${url}`);
+  return readFileSync(file, "utf8");
 }
 
 const sitemapOptions = {

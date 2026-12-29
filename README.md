@@ -75,6 +75,21 @@ served from `/pagefind`. Only post bodies are indexed (the `<article>` with
 run by hand; the index is rebuilt on every deploy. It doesn't exist under
 `npm run dev`, so check search with `npm run build && npm run preview`.
 
+### Pitch Form
+
+The form on `/write-with-us` is `src/components/PitchForm.astro`. It posts to
+`src/pages/api/pitch.ts` (the site's one server function), which checks the
+submission and forwards it to a private Zapier workflow that files it in Gmail
+under the "Blog Pitches" label, outside the inbox.
+
+The workflow's webhook address is the `PITCH_WEBHOOK_URL` environment variable
+on Vercel (Production and Preview). It's read when the page is built and again
+when the form is sent, so redeploy after changing it. Without it the page says
+the form is closed. Don't commit the address: anyone who has it can skip the
+checks.
+
+### Links Between Posts
+
 Link to other posts with relative paths (`[What Is Mobility?](/what-is-mobility)`),
 not `https://themobilityblog.com/...` URLs, which bounce through two redirects
 (apex → www, trailing slash stripped) before landing.

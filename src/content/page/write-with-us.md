@@ -1,14 +1,17 @@
 ---
 title: "Write With Us"
-description: "Coaches, trainers, and clinicians: pitch an article to The Mobility Blog. Send a short intro, your credentials, and an outline of your topic."
+description: "Coaches, trainers, and clinicians: pitch an article to The Mobility Blog. Send your credentials and an outline of your topic through the form."
 ---
 
-## Submit Articles and Ideas, or Contact Us Directly
+## Pitch an Article
 
-We welcome submissions from coaches and trainers who are passionate about contributing to The Mobility Blog.
+We publish guest posts from coaches, trainers, and clinicians who work with people on mobility and joint health and have something to say about it.
 
-Your expertise is invaluable to us, and we are eager to receive your thoughtful, knowledge-driven articles that align with our focus on mobility and joint health.
+Before you send a pitch:
 
-If you are a professional in the field or have relevant experience to share, this is a great opportunity for you to showcase your expertise and contribute to the professional growth of our readers.
+- **Write from your own practice.** Guest posts run under your name, with your credentials in the byline.
+- **No paid posts or link placements.** We don't sell posts or links, at any price.
+- **No agencies or brands.** We don't take pitches sent on behalf of a client, company, or product.
+- **We only reply if it's a fit.** We read every pitch, but we can't answer them all.
 
-Please email a brief introduction, your qualifications, and an outline of your proposed topic to [brian@movewithpurpose.com](mailto:brian@movewithpurpose.com).
+You can also use the form to ask a question, point out a mistake, or make a privacy request.
