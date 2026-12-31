@@ -6,7 +6,7 @@ description: Stretching feels like the kind place to start with an older adult. 
   them.
 date: '2026-12-29T12:00:00Z'
 dateModified: '2026-12-30T12:00:00Z'
-featuredImage: /images/posts/strength-before-mobility-older-adults.jpg
+featuredImage: /images/posts/strength-before-mobility-older-adults-bench.jpg
 imageAlt: Side view of a translucent figure rising from a bench, muscles and skeleton
   visible, with the hip, knee, and ankle glowing orange
 categories:
