@@ -20,9 +20,9 @@ export const BRIAN_PATH = "/author/brian-murray";
 export const BRIAN_URL = `${SITE}${BRIAN_PATH}`;
 export const BRIAN_ID = `${BRIAN_URL}#person`;
 export const BRIAN_MOTIVE_PROFILE = "https://www.movewithpurpose.com/trainer/brian-murray";
-/** Headshot (Brian, 2026-12-10), the same photo as his Motive profile. */
-export const BRIAN_PHOTO = "/images/authors/brian-murray.webp";
-export const BRIAN_THUMB = "/images/authors/brian-murray-thumb.webp";
+/** Headshot (Brian, 2026-12-30), the same photo as his Motive profile: the yellow-background portrait. */
+export const BRIAN_PHOTO = "/images/authors/brian-murray-portrait.webp";
+export const BRIAN_THUMB = "/images/authors/brian-murray-portrait-thumb.webp";
 
 const FAS = { "@type": "Organization", name: "Functional Anatomy Seminars", url: "https://functionalanatomyseminars.com/" } as const;
 
