@@ -9,6 +9,33 @@ brief.
 The `briefs/` folder sits outside `src/`, so nothing here is built into the
 site.
 
+## What This Blog Is For
+
+This is not a how-to site for exercises (Brian, 2027-01-02). It's where Brian
+explains how training works and argues about what it means. The mix to aim for
+across posts:
+
+- **About half: training ideas explained.** How something works and why it
+  matters, such as `/why-mobility-doesnt-stick` or
+  `/strength-training-for-mobility`.
+- **Most of the rest: philosophical pieces.** They take a position or question
+  how the industry thinks and talks, such as
+  `/when-the-method-becomes-the-answer`, `/what-we-mean-when-we-say-tight`, or
+  `/fitness-is-something-you-maintain`.
+- **The smallest group: exercise deep dives.** One exercise or position, looked
+  at closely, with a point of view. `/jefferson-curl` and `/pancake-stretch`
+  are the models: the exercise is the way into a bigger question.
+
+When picking or drafting a topic:
+
+- Start from an idea Brian would want to argue. Use search data to shape the
+  title and the angle. A topic doesn't need a search number to be worth
+  writing.
+- If a draft could run on any fitness site with the name swapped, it needs a
+  stronger argument or it shouldn't run.
+- Rules below about exercise steps, doses, and putting the exercises in the
+  first third apply only to exercise deep dives.
+
 ## How to Run a Brief
 
 Give Claude a prompt like:
